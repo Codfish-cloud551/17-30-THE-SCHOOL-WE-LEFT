@@ -1,0 +1,42 @@
+html,body{height:100%}*{box-sizing:border-box}body{margin:0;overflow:hidden;color:var(--ink);--ink:#233c4a;--accent:#be4a27;--paper:#eef3f4;font:14px Arial,"Microsoft YaHei",sans-serif;user-select:none;-webkit-user-select:none}
+body.dark{--ink:#f9f5e9;--accent:#ffc180;--paper:#172842}
+#world{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}#world:active{cursor:grabbing}
+header,#tools,footer,#guide,#msg,#marks button{position:fixed}
+header{left:4vw;top:4vh;pointer-events:none}b{display:block;font:normal clamp(56px,6.7vw,120px)/.9 Georgia,serif;letter-spacing:-.075em}
+small{display:block;font-size:clamp(10px,.84vw,16px);letter-spacing:.18em;margin-top:10px}
+p{letter-spacing:.14em;font-size:12px;opacity:.8}
+button{color:inherit;background:none;border:0;font:inherit;cursor:pointer;min-height:40px;padding:0 12px;letter-spacing:.08em}
+button:hover{color:var(--accent)}#tools{right:4vw;top:5vh;display:flex;align-items:center;gap:8px}
+#home{font-size:25px}#sound{border:1px solid #78909e88;border-radius:30px;font-size:12px}
+footer{bottom:4vh;width:92%;left:4%;display:flex;align-items:end;justify-content:space-between;gap:2vw}
+nav{display:flex;align-items:center;gap:3px;border-top:1px solid #79909e8a;padding-top:6px}
+nav button{border-radius:30px;min-width:40px}
+.active{background:var(--ink);color:var(--paper)}
+#dial{width:min(41vw,660px);text-align:center}output{font:30px Georgia;letter-spacing:.02em}
+#ruler{position:relative;height:22px;margin:6px 0 0;background:repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px calc(100% / 24)) top/100% 15px no-repeat,repeating-linear-gradient(90deg,#82939d 0 1px,transparent 1px calc(100% / 144)) top/100% 7px no-repeat}
+input{position:absolute;inset:-9px 0;width:100%;height:42px;opacity:0;cursor:ew-resize;margin:0;z-index:2}i{position:absolute;width:3px;height:23px;top:-4px;background:var(--accent);pointer-events:none}
+#hours{position:relative;height:18px}#hours button{position:absolute;transform:translateX(-50%);font:12px Georgia;min-height:24px;padding:0}
+#guide{bottom:5px;text-align:center;width:100%;font-size:11px;letter-spacing:.13em;opacity:.82;pointer-events:none}
+#msg{top:8vh;left:50%;transform:translateX(-50%);font:clamp(19px,2vw,35px) SimSun,serif;letter-spacing:.16em;white-space:nowrap;transition:opacity .65s;opacity:0;pointer-events:none}
+#marks button{transform:translate(-50%,-100%);min-height:29px;background:#fffef7;color:#283b44;border-radius:18px;box-shadow:0 3px 12px #0a172630;font-size:12px;white-space:nowrap;padding:0 10px}
+#marks button:after{content:"";position:absolute;left:50%;bottom:-10px;height:10px;border-left:1px solid white}
+#marks button:before{content:"";display:inline-block;background:#db6138;border-radius:50%;width:6px;height:6px;margin:0 6px 2px 0}
+#marks button:hover{background:#ffe4af}
+dialog{padding:18px;background:#fffdf5;color:#263947;border:none;max-width:94vw;text-align:center;box-shadow:0 14px 80px #06152244}
+dialog::backdrop{background:#0b1b2abd;backdrop-filter:blur(5px)}#frame>*{display:block;max-width:84vw;max-height:65dvh;margin:auto}
+#caption{padding:14px 0 6px;letter-spacing:.1em}#close{position:absolute;right:6px;top:6px;border-radius:50%;background:#fffdf5;font-size:23px;width:40px}
+#choices button{font-size:13px;border-bottom:1px solid #abb3b3;margin:0 4px}
+@media(max-width:760px){
+header{top:3vh;left:5%}header p{font-size:10px}#tools{top:3vh}#msg{top:18%;font-size:18px}
+footer{bottom:4%;flex-wrap:wrap;gap:10px 0}#dial{order:-1;width:94%;margin:auto}
+nav{padding:0;gap:0}nav button{padding:0 8px;min-width:36px;font-size:13px}
+#marks button{font-size:11px;padding:0 7px}#guide{font-size:10px;bottom:1%}}
+@media(max-height:550px){header p,small,#guide{display:none}header b{font-size:42px}footer{flex-wrap:nowrap}#dial{order:0;width:38%}nav button{padding:0 5px;min-width:27px}#msg{top:5%}}
+
+#frame img[src$="svg"]{animation:lift .55s ease-out}@keyframes lift{from{transform:translateY(30px) rotate(-8deg);opacity:.1}}
+
+.closeup header{visibility:hidden}
+.closeup #tools,.closeup footer,.closeup #guide{background:var(--paper);border-radius:6px}
+.closeup footer{padding:7px 12px;box-shadow:0 3px 18px #09253318}
+.closeup #guide{left:50%;transform:translateX(-50%);width:max-content;padding:0 8px}
+@media(max-width:760px){.closeup footer{padding:5px 3px}}

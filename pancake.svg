@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="380" viewBox="0 0 344 380">
+<defs><linearGradient id="p" x2=".6" y2=".8"><stop stop-color="#fff3d3"/><stop offset="1" stop-color="#d8ac74"/></linearGradient><linearGradient id="b" x2=".7" y2="1"><stop stop-color="#ffc54a"/><stop offset=".6" stop-color="#eb8933"/><stop offset="1" stop-color="#934018"/></linearGradient>
+<filter id="rough"><feTurbulence baseFrequency=".19" numOctaves="4" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="8"/></filter>
+<pattern id="seeds" width="39" height="31" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><ellipse cx="15" cy="6" rx="3.3" ry="1.5" fill="#fff3ab"/><path d="M22 19h9v5h-9z" fill="#568433"/><ellipse cx="5" cy="15" rx="2" ry="1" fill="#492c18"/></pattern></defs>
+<path d="M120 64q-17-14 0-29t0-26M160 52q-16-9 0-27t0-20M192 43q-9-11 2-22" stroke="#b3a18b" stroke-width="2" fill="none" opacity=".5"/>
+<g transform="rotate(-9 175 200)"><path d="M55 138L175 69l115 70-23 189H78Z" fill="#b18350"/>
+<g filter="url(#rough)"><path d="M87 179L73 88q14-43 52-22l65-17 51 14q34-4 33 38l-13 121Z" fill="#98502a"/>
+<path d="M83 108q-24-40 7-32t42-8 39 6 51-15 45 39L223 190H99Z" fill="#739830"/>
+<path d="M78 102L99 78l68 8 77-16 28 33-22 145H91Z" fill="#ffe78c"/>
+<path id="wrap" d="M76 113q21-22 41-9t52-2 47-6 53 10l-10 124H93Z" fill="url(#b)"/>
+<use href="#wrap" fill="url(#seeds)" style="fill:url(#seeds)"/><path d="M85 121l167-9-10 99-146 23Z" fill="url(#seeds)"/></g>
+<path d="M55 138l238 55-26 140-187 6Z" fill="#c99f69"/><path d="M55 138l148 60 88-60-23 194-189 6Z" fill="url(#p)"/>
+<path d="M85 310h174M85 317h174" stroke="#af4926" stroke-width="2"/><text x="174" y="267" text-anchor="middle" fill="#af4926" font-family="KaiTi,serif" font-size="30">鸡 蛋 饼</text></g></svg>
